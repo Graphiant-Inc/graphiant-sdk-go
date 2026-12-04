@@ -4,7 +4,7 @@ All notable changes to the Graphiant SDK Go will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
-## [26.11.0] - 2026-11-25
+## [26.11.0] - 2026-12-04
 
 No breaking API changes (per [oasdiff](https://github.com/oasdiff/oasdiff)). **Breaking:** minimum Go version is now **1.26.11** (see *Security*).
 
